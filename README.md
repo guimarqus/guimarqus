@@ -41,8 +41,6 @@ Busco construir aplicações eficientes, seguras, escaláveis e de fácil manute
   <img alt="OpenAI" title="OpenAI" width="45" src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" />
 </p>
 
-OpenAI · RAG · LLMs · Integração de IA
-
 ### Autenticação e segurança
 
 <p>
@@ -50,8 +48,6 @@ OpenAI · RAG · LLMs · Integração de IA
   &nbsp;
   <img alt="CodeIgniter Shield" title="CodeIgniter Shield" width="45" src="https://api.iconify.design/lucide/shield-check.svg?color=%23EF4223" />
 </p>
-
-Keycloak · CodeIgniter Shield · IAM
 
 ### Desenvolvimento e DevOps
 
