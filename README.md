@@ -3,69 +3,97 @@
 
 **Desenvolvedor Back-end | Inteligência Artificial & RAG**
 
-Desenvolvendo soluções inteligentes por meio da engenharia de software e da inteligência artificial.
-
 ## Sobre mim
 
-Desenvolvedor back-end com foco em engenharia de software, desenvolvimento de APIs REST, integração de sistemas e aplicações com inteligência artificial.
+Desenvolvedor back-end com foco em APIs REST, integração de sistemas, arquitetura de software e aplicações com inteligência artificial.
+Atuo com soluções RAG (Retrieval-Augmented Generation), OpenAI, gerenciamento de identidade, autenticação e autorização.
+Busco construir aplicações eficientes, seguras, escaláveis e de fácil manutenção, seguindo boas práticas de engenharia de software.
 
-Atuo com Retrieval-Augmented Generation (RAG), OpenAI, autenticação, autorização e infraestrutura back-end.
+## Tecnologias e ferramentas
 
-Busco desenvolver soluções eficientes, escaláveis e de fácil manutenção, aplicando boas práticas de desenvolvimento de software.
+### Linguagens e frameworks
 
-## Tecnologias e Ferramentas
+<p>
+  <img alt="C#" title="C#" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+  &nbsp;
+  <img alt=".NET" title=".NET" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
+  &nbsp;
+  <img alt="PHP" title="PHP" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
+  &nbsp;
+  <img alt="CodeIgniter" title="CodeIgniter" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" />
+</p>
 
-### Linguagens e Frameworks
+### Bancos de dados e cache
 
-![Skills](https://skillicons.dev/icons?i=cs,dotnet,php)
+<p>
+  <img alt="MySQL" title="MySQL" width="45" src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+  &nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  &nbsp;
+  <img alt="Redis" title="Redis" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" />
+  &nbsp;
+  <img alt="phpMyAdmin" title="phpMyAdmin" width="45" src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" />
+</p>
 
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+### Inteligência artificial
 
-### Bancos de Dados e Cache
+<p>
+  <img alt="OpenAI" title="OpenAI" width="45" src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" />
+</p>
 
-![Skills](https://skillicons.dev/icons?i=mysql,postgres,redis)
+OpenAI · RAG · LLMs · Integração de IA
 
-![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=flat-square&logo=phpmyadmin&logoColor=white)
+### Autenticação e segurança
 
-### Inteligência Artificial
+<p>
+  <img alt="Keycloak" title="Keycloak" width="45" src="https://cdn.simpleicons.org/keycloak/4D9CBF" />
+  &nbsp;
+  <img alt="CodeIgniter Shield" title="CodeIgniter Shield" width="45" src="https://api.iconify.design/lucide/shield-check.svg?color=%23EF4223" />
+</p>
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-161b22?style=flat-square)
-
-### Autenticação e Autorização
-
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
-![CodeIgniter Shield](https://img.shields.io/badge/CodeIgniter_Shield-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+Keycloak · CodeIgniter Shield · IAM
 
 ### Desenvolvimento e DevOps
 
-![Skills](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman)
+<p>
+  <img alt="Git" title="Git" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+  &nbsp;
+  <img alt="GitHub" title="GitHub" width="45" src="https://cdn.simpleicons.org/github/808080" />
+  &nbsp;
+  <img alt="Azure DevOps" title="Azure DevOps" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" />
+  &nbsp;
+  <img alt="Postman" title="Postman" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />
+  &nbsp;
+  <img alt="Visual Studio" title="Visual Studio" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" />
+  &nbsp;
+  <img alt="VS Code" title="VS Code" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+</p>
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+### Desenvolvimento de jogos
 
-### Desenvolvimento de Jogos
+<p>
+  <img alt="Unity" title="Unity" width="45" src="https://cdn.simpleicons.org/unity/808080" />
+</p>
 
-![Skills](https://skillicons.dev/icons?i=unity)
+## Competências
 
-## Áreas de atuação e interesse
-
-- Desenvolvimento Back-end
-- Inteligência Artificial e RAG
-- Integração de modelos de linguagem (LLMs)
+- Engenharia de software e desenvolvimento back-end
 - Desenvolvimento e integração de APIs REST
+- Inteligência artificial, RAG e LLMs
 - Autenticação e autorização
-- Gerenciamento de Identidade e Acesso (IAM)
+- Gerenciamento de identidade e acesso (IAM)
 - Bancos de dados e estratégias de cache
 - Arquitetura de software
 - Programação Orientada a Objetos (POO)
 - Clean Code e princípios SOLID
 - Padrões de projeto (Design Patterns)
-- DevOps e controle de versão
+- DevOps e versionamento de código
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guimarques2020/)
+<a href="https://www.linkedin.com/in/guimarques2020/">
+  <img alt="LinkedIn" title="LinkedIn" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
+</a>
 
 ---
 
